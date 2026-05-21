@@ -1,0 +1,74 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Bash(git checkout *)",
+      "Bash(git pull *)",
+      "Bash(git merge *)",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(npm --version)",
+      "Bash(npx *)",
+      "Bash(node -e ' *)",
+      "Bash(flutter *)",
+      "Bash(dart *)",
+      "Bash(dart analyze *)",
+      "Bash(dart run *)",
+      "Bash(flutter build *)",
+      "Bash(flutter analyze *)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(adb devices)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "mcp__plugin_supabase_supabase__list_projects",
+      "mcp__plugin_supabase_supabase__execute_sql",
+      "mcp__plugin_supabase_supabase__apply_migration"
+    ]
+  },
+  "enabledPlugins": {
+    "supabase@claude-plugins-official": true
+  },
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"],
+      "description": "Live documentation lookup for any library or framework"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp", "--browser", "chrome"],
+      "description": "Browser automation for E2E testing and UI verification"
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+      "description": "Chain-of-thought reasoning for complex multi-step problems"
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_PAT_HERE"
+      },
+      "description": "GitHub operations — PRs, issues, repos"
+    },
+    "supabase": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase@latest", "--project-ref=YOUR_PROJECT_REF"],
+      "description": "Supabase database operations"
+    },
+    "exa-web-search": {
+      "command": "npx",
+      "args": ["-y", "exa-mcp-server"],
+      "env": {
+        "EXA_API_KEY": "YOUR_EXA_API_KEY_HERE"
+      },
+      "description": "Web search and research via Exa API"
+    }
+  }
+}

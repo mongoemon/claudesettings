@@ -1,0 +1,44 @@
+# ── Secrets & credentials ──────────────────────────────────────────
+.credentials.json
+*.key
+*.pem
+*.p12
+
+# settings.json contains real API keys in the permissions allow list — never commit it
+# Use settings.example.json as the shareable template instead
+settings.json
+
+# ── Ephemeral runtime data ─────────────────────────────────────────
+cache/
+downloads/
+backups/
+file-history/
+shell-snapshots/
+session-env/
+statsig/
+ide/
+
+# ── Personal session & memory data ────────────────────────────────
+projects/
+sessions/
+tasks/
+history.jsonl
+.last-cleanup
+
+# ── ECC install state (machine-specific) ──────────────────────────
+ecc/
+
+# ── Plugin runtime cache & marketplace data ────────────────────────
+plugins/cache/
+plugins/marketplaces/
+plugins/installed_plugins.json
+plugins/known_marketplaces.json
+.agents/
+
+# ── Personal planning notes ────────────────────────────────────────
+plans/
+
+# ── OS files ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
